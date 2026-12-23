@@ -1,16 +1,21 @@
-## Hi there 👋
+# Yo, I'm JuliaReynolds1987
 
-<!--
-**JuliaReynolds1987/JuliaReynolds1987** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer · Mandarin & Thai
 
-Here are some ideas to get you started:
+**What do you do outside of code?**
+Enjoys fountain pens and woodworking. Will happily debate editor themes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a game developer. Just a dev and a terminal. Based in San Jose, USA.
+
+**Which languages do you speak?**
+Native Hungarian, learning Russian.
+
+**What are you working on right now?**
+Exploring performance; Building a browser extension; Learning C++ and Elixir.
+
+**What do you work with?**
+Python, TypeScript & Next.js, Haskell, Python & PyTorch, Python & pandas, Go, TypeScript.
+
+**Any fun fact?**
+I own more keyboards than desks.
